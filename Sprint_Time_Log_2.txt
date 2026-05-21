@@ -26,15 +26,18 @@ The expected minimum amount of time each Sprint for each category is as follows:
 
 |Date      |Start Time|Category|Description                                 |Total Minutes|
 |----------|----------|:------:|--------------------------------------------|:-----------:|
-|  5/12    | 12:45    |  TP    |  In class planning and working on basics   |     90      |
-|  5/14    | 12:45    |  TP    |  Check in meeting                          |     30      |
-|  5/14    | 1:30     |  IM    |  Learn about how to program in rust        |     45      |
-|  5/14    | 3:00     |  IM    |  Learn how to host/run rust and practice   |     90      |
-|  5/15    | 3:00     |  IM    |  Learn about tree's                        |     90      |
-|  5/18    | 4:00     |  IM    |  Try to code the program on my own         |     45      |
-|          |          |        |                                            |             |
-|          |          |        |                                            |             |
-|          |          |        |                                            |             |
+|  5/12    | 12:45pm  |  TP    |  In class planning and working on basics   |     90      |
+|  5/13    | 4:00pm   |  IM    |  Learn about why rust is a good lang       |     30      |
+|  5/14    | 12:45pm  |  TP    |  Check in meeting                          |     30      |
+|  5/14    | 1:30pm   |  IM    |  Learn about how to program in rust        |     45      |
+|  5/14    | 3:00pm   |  IM    |  Learn how to host/run rust and practice   |     90      |
+|  5/15    | 3:00pm   |  IM    |  Learn about tree's                        |     90      |
+|  5/17    | 4:00pm   |  IM    |  try to program the hw my hand             |     45      |
+|  5/19    | 3:00pm   |  TP    |  Add color to the base website             |     120     |
+|  5/19    | 10:00pm  |  IM    |  Try to get the environment set up         |     90      |
+|  5/20    | 8:00am   |  IM    |  Have AI make the first run of code        |     60      |
+|  5/20    | 8:00pm   |  IM    |  fix the code/make it work in environment  |     90      |
+|  5/20    | 10:00pm  |  IM    |  make the code more complex                |     60      |
 |          |          |        |                                            |             |
 |          |          |        |                                            |             |
 |          |          |        |                                            |             |
@@ -45,7 +48,7 @@ _Note: Add more rows as needed._
 
 |Categroy                       |Total Time (Hours:Minutes)|
 |-------------------------------|:------------------------:|
-|IM - Individual Module         |            4:30          |
-|TP - Team Project              |            2             | 
+|IM - Individual Module         |            10            |
+|TP - Team Project              |            4             | 
 |MTG - Class Meetings           |            4             |* I came to class every day
-|**TOTAL**                      |                          |
+|**TOTAL**                      |            18            |
